@@ -1,0 +1,362 @@
+*{margin:0;padding:0}
+
+body{
+  font-family:"Roboto",Arial,sans-serif;
+  background:#1A0E35;
+  color:#E5E7EB;
+  line-height:1.6;
+}
+
+img{max-width:100%;height:auto;display:block}
+
+a{color:#3B82F6;text-decoration:none}
+a:hover{text-decoration:underline}
+
+.container{
+  width:90%;
+  max-width:1100px;
+  margin:0 auto;
+  text-align:center;
+}
+
+header{
+  background:#0F0E20;
+  border-bottom:1px solid #23233d;
+  padding:8px 0;
+}
+
+.brand{
+  font-family:"Orbitron",Arial,sans-serif;
+  font-weight:700;
+  font-size:20px;
+  color:#fff;
+  margin:8px 0 6px;
+}
+
+nav ul{
+  list-style:none;
+  margin:6px 0 10px;
+  padding:0;
+  text-align:center;
+}
+nav ul li{
+  display:inline-block;
+  margin:0 6px;
+  vertical-align:middle;
+}
+nav a{
+  color:#E5E7EB;
+  padding:6px 10px;
+  border:1px solid #8a8fa3;
+  border-radius:6px;
+}
+nav a:hover{
+  background:#2a2a45;
+  text-decoration:none;
+}
+
+h1,h2{
+  font-family:"Orbitron",Arial,sans-serif;
+  margin:16px 0 8px;
+}
+
+main h1,main h2,main h3{text-align:center}
+main p{
+  text-align:justify;
+  max-width:900px;
+  margin:0 auto 12px;
+}
+main ul,main ol{
+  text-align:center
+  ;
+  max-width:900px;
+  margin:0 auto 12px;
+  padding-left:18px;
+}
+li{margin-bottom:6px}
+
+.portada .texto,
+.portada .imagen{
+  display:inline-block;
+  width:48%;
+  margin:8px 1%;
+  vertical-align:top;
+}
+.portada h1{
+  font-size:28px;
+  margin:10px 0 8px;
+}
+.portada p{
+  color:#AAB1C5;
+  margin:0 0 12px;
+}
+
+.btn--outline,
+.recuadro{
+  display:inline-block;
+  color:#E5E7EB;
+  border:1px solid #8a8fa3;
+  border-radius:6px;
+  padding:8px 12px;
+}
+.btn--outline:hover,
+.recuadro:hover{
+  background:#2a2a45;
+  text-decoration:none;
+}
+
+main img{
+  max-width:520px;
+  margin:10px auto 16px;
+  border-radius:6px;
+}
+
+.producto{
+  display:inline-block;
+  width:48%;
+  margin:8px 1%;
+  vertical-align:top;
+  background:#141229;
+  border:1px solid #23233d;
+  border-radius:6px;
+}
+.producto img{
+  width:100%;
+  height:auto;
+  border-bottom:1px solid #23233d;
+}
+.producto p{
+  text-align:justify;
+  padding:8px;
+}
+
+form{
+  background:#141229;
+  border:1px solid #23233d;
+  border-radius:6px;
+  padding:12px;
+  max-width:640px;
+  margin:0 auto;
+}
+label{display:block;margin:8px 0 4px}
+input,textarea,button{width:100%;font:inherit}
+input,textarea{
+  background:#0F0E20;
+  color:#E5E7EB;
+  border:1px solid #3a3f57;
+  border-radius:6px;
+  padding:8px 10px;
+}
+textarea{min-height:120px;resize:vertical}
+button{
+  margin-top:10px;
+  background:#2563EB;
+  color:#fff;
+  border:none;
+  border-radius:6px;
+  padding:10px 12px;
+  cursor:pointer;
+}
+button:hover{background:#1e54c9}
+
+footer{
+  color:#AAB1C5;
+  border-top:1px solid #23233d;
+  padding:12px 0 18px;
+  text-align:center;
+  margin-top:24px;
+}
+
+@media (max-width: 768px) {
+  nav ul li {
+    display: block;
+    margin: 8px 0;
+  }
+
+  .portada .texto, 
+  .portada .imagen, 
+  .producto {
+    width: 100%;
+    margin: 8px 0;
+  }
+
+  main img {
+    max-width: 100%;
+  }
+}
+
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px 12px;
+}
+
+/* Titulos centrados */
+h1, h2, h3 {
+  text-align: center;
+  font-family: "Orbitron", sans-serif;
+}
+
+form {
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 8px;
+  margin: 0 auto;
+  max-width: 500px;
+}
+
+form label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 500;
+}
+
+form input, form select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border-radius: 6px;
+  border: none;
+  background: #2A2750;
+  color: white;
+}
+
+
+button, input[type="submit"] {
+  width: 100%;
+  padding: 10px;
+  margin-top: 16px;
+  background: #3B5BFF;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover, input[type="submit"]:hover {
+  background: #2F49D8;
+}
+
+
+form input[type="radio"] {
+  margin-right: 6px;
+}
+
+form div {
+  margin-top: 8px;
+  text-align: center;
+}
+
+
+#resultado {
+  margin-top: 16px;
+  text-align: center;
+}
+
+
+footer {
+  margin-top: 40px;
+  padding: 16px;
+  background: #0f0e20;
+  text-align: center;
+  font-size: 14px;
+  color: #E5E7EB;
+}
+
+
+@media (max-width: 600px) {
+  main {
+    padding: 10px;
+  }
+  form {
+    padding: 14px;
+  }
+}
+
+/* ... TU CSS ANTERIOR ... */
+
+/* Submenú interno de categorías en Productos */
+.subnav {
+  margin: 18px auto 8px;
+}
+.subnav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+.subnav a {
+  border: 1px solid #3a3f57;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 14px;
+  color: #E5E7EB;
+}
+.subnav a:hover {
+  background: #2a2a45;
+  text-decoration: none;
+}
+
+/* Bloques y grilla de productos */
+.bloque-productos {
+  margin-top: 26px;
+}
+
+.grid-productos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+/* Ajusto .producto para que funcione bien como card */
+.producto {
+  background: #141229;
+  border: 1px solid #23233d;
+  border-radius: 6px;
+  width: 260px;
+  max-width: 100%;
+  text-align: left;
+}
+.producto img {
+  width: 100%;
+  height: auto;
+  border-bottom: 1px solid #23233d;
+}
+.producto h3 {
+  text-align: left;
+  margin: 10px 10px 4px;
+}
+.producto p {
+  text-align: left;
+  padding: 0 10px 10px;
+}
+
+/* Resultado de promociones */
+#resultado {
+  margin-top: 20px;
+  text-align: left;
+  max-width: 420px;
+  margin-left: auto;
+  margin-right: auto;
+  background: #141229;
+  border: 1px solid #23233d;
+  border-radius: 6px;
+  padding: 12px 14px;
+}
+#resultado p {
+  margin-bottom: 6px;
+}
+
+/* Responsive extra para tarjetas */
+@media (max-width: 768px) {
+  .grid-productos {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+

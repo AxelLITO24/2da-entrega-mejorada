@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Gamer Pro</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="brand">Gamer Pro, <span class="thin">PCs Gamers</span></div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="ubicacion.html">Ubicación</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="promociones.html">Promociones</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="hero">
+        <div class="container">
+            <h1>Contacto</h1>
+            <p class="lead">
+                ¿Querés armar tu propia PC o tenés alguna duda? Completá el formulario y nos ponemos en
+                contacto con vos.
+            </p>
+
+            <!-- action="#" evita redirigir a una página inexistente -->
+            <form id="form-contacto" action="#" method="post">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="consulta">Consulta:</label>
+                <textarea id="consulta" name="consulta" rows="5" required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2025 Gamer Pro — Tu mundo gamer comienza aquí.</p>
+        <p><a href="contacto.html">Contacto</a> | <a href="ubicacion.html">Ubicación</a></p>
+    </footer>
+
+    <script>
+      // Pequeña simulación de envío sin redirigir
+      document.getElementById("form-contacto").addEventListener("submit", function (e) {
+        e.preventDefault();
+        alert("Gracias por tu consulta. Te responderemos a la brevedad.");
+        this.reset();
+      });
+    </script>
+</body>
+</html>
